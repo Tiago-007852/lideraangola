@@ -392,13 +392,23 @@ export default function Home() {
 
         <section className="band-dark" id="oportunidade">
           <div className="w">
-            <div className="plans-header">
-              <span className="eyebrow">Investimento e inscrição</span>
-              <h2>A oportunidade que poderá ter</h2>
-              <p className="lead lead-dark">
-                Apresentar ideias com segurança, conduzir reuniões com presença e valorizar o seu
-                perfil profissional. Escolha o ritmo que lhe serve.
-              </p>
+            <div className="oportunidade-head">
+              <div>
+                <span className="eyebrow">Investimento e inscrição</span>
+                <h2>A oportunidade que poderá ter</h2>
+                <p className="lead lead-dark">
+                  Apresentar ideias com segurança, conduzir reuniões com presença e valorizar o seu
+                  perfil profissional. Escolha o ritmo que lhe serve.
+                </p>
+              </div>
+              <div>
+                <Video
+                  video={videos.oportunidade}
+                  titulo="A oportunidade que poderá ter"
+                  legenda="Adilson Camacho · O impacto da oratória"
+                  duracao="1:49"
+                />
+              </div>
             </div>
 
             <Inscricao />

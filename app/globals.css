@@ -745,6 +745,15 @@ section {
   color: var(--ink);
 }
 
+.band-dark .video-caption {
+  border-top-color: var(--hairline-dark);
+  color: var(--ink-mute);
+}
+
+.band-dark .video-caption strong {
+  color: var(--white);
+}
+
 .video-fallback {
   width: 100%;
   aspect-ratio: 9 / 16;
@@ -891,6 +900,18 @@ section {
 .plans-header {
   max-width: 680px;
   margin-bottom: 48px;
+}
+
+.oportunidade-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) 340px;
+  gap: 64px;
+  align-items: center;
+  margin-bottom: 56px;
+}
+
+.oportunidade-head .lead {
+  max-width: 54ch;
 }
 
 .plans {
@@ -1644,7 +1665,8 @@ select:focus {
   .program-grid,
   .schedule-grid,
   .enroll-grid,
-  .mentors-band {
+  .mentors-band,
+  .oportunidade-head {
     grid-template-columns: 1fr;
     gap: 48px;
   }
